@@ -55,7 +55,17 @@ Dokumentasi:
 http://127.0.0.1:8000/docs
 
 ## Nama Pembuat
-[Nama anggota kelompok]
+Nama Lengkap: [Jandra Hadi Nurkarim]
+   NIM: [10123431]
+
+Nama Lengkap: [Muhammad Zidan]
+   NIM: [10123441]
+
+Nama Lengkap: [Rafi Hadyan]
+   NIM: [10123454]
+
+Nama Lengkap: [Rafi Rifaldi]
+   NIM: [10123467]
 
 ## Dokumentasi Pengujian
 Lihat folder screenshots.
